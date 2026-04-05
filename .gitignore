@@ -1,0 +1,17 @@
+*.class
+
+output.txt
+*.log
+
+*.zip
+
+.idea/
+.vscode/
+*.iml
+*.project
+*.classpath
+.metadata/
+.settings/
+
+.DS_Store
+Thumbs.db
